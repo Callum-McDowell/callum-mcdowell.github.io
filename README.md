@@ -8,6 +8,8 @@ Run the site locally by following the instructions in [Dockerfile](./Dockerfile)
 
 The site contents are in `docs/`.
 
+Post timestamps use the format `date "+%Y-%m-%d %H:%M:%S %z"`.
+
 ## Deploy
 
 Push `main` to origin. A GitHub actions runner will automatically deploy the latest version on `main`.
