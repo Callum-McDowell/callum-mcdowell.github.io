@@ -30,7 +30,7 @@ GitHub Pages uses Jekyll as the static site generator, for which I've written a 
 
 I'm not a web dev by trade, so please forgive any beginner mistakes. The code is typed by hand and reviewed by AI--typed by hand since I'm doing this as a hobby, and a hobby is about learning, not efficiency.
 
-As I mentioned earlier, the site uses a custom theme for Jekyll. The theme is written in raw HTML and CSS, and my guiding principle was **simple and small**, to the extent that I don't even set a custom font (more on that later). Hopefully your system/browser font looks as good to me as it does to you!
+As I mentioned earlier, the site uses a custom theme for Jekyll. The theme is written in raw HTML and CSS, and my guiding principle was **simple and small**, to the extent that I don't even set a custom font (more on that later). Hopefully your system/browser font looks as good to you as it does to me!
 
 The CSS is inspired by <http://bettermotherfuckingwebsite.com/> and "[100 Bytes of CSS to look great everywhere](https://gist.github.com/JoeyBurzynski/617fb6201335779f8424ad9528b72c41)". I extended it with [system colours](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/system-color) for a quick 'n' dirty (accessible!) light and dark colour scheme, plus added some styling for elements like the header and footer.
 
